@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MAT_Sea
+  m_Shader: {fileID: -6465566751694194690, guid: 9aa6696d777938f4b83b3d7d51ca078d, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _SampleTexture2D_3e6ed50316d34b9996b92365bdbb884c_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 62a4cde23a9a5394895b2b4df1b446b9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_ea1da54c80594bd285b9c864e7267ad2_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 7856ca4578048df418187f927f9f01ee, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_0ba99f3ea9dd40ceb6a22f2c6af20a1f_Out_0_Texture2D:
+        m_Texture: {fileID: 10300, guid: 0000000000000000f000000000000000, type: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_7baf3cea5db24e1fa01de56b6f90af2f_Out_0_Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_9dd38b2b7968417aa69d223ebe61c26d_Out_0_Texture2D:
+        m_Texture: {fileID: 2800000, guid: cd93c6b740bc9f349889cec601c6f7f0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_a00631ed9fa84bbea41f7aa4f51ac84e_Out_0_Texture2D:
+        m_Texture: {fileID: 2800000, guid: dd2e21fb358baa649a7ad7d1d6e722f5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Texture2DAsset_f08d75d95220444d8dd79de25e4b1d6b_Out_0_Texture2D:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Distance: 0.66
+    - _Float: 0.53
+    - _Intersection_Foam_Depth: 0.38
+    - _Intersection_Foam_Fade: 0
+    - _Intersection_Foam_Spread: 0.31
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _Refraction_Scale: 0.49
+    - _Refraction_Speed: 0.03
+    - _Refraction_Strength: 0.002
+    - _RippleSpeed: 3.52
+    - _ScreenSpaceReflectionsContributeTransparent: 1
+    - _Steps: 3
+    - _WaveSpeed: 0.1
+    - _WritesColor: 1
+    m_Colors:
+    - _Deep_Color: {r: 0.10511213, g: 0.2864948, b: 0.5018867, a: 0}
+    - _Shalllow_Color: {r: 0.28111157, g: 0.76319015, b: 0.9029649, a: 0}
+    - _UV: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &3562121388114961756
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 11
